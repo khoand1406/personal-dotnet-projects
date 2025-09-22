@@ -1,0 +1,6 @@
+@S3_S4_CientMVC_HostAddress = http://localhost:5008
+
+GET {{S3_S4_CientMVC_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
